@@ -11,6 +11,7 @@ SPDX-License-Identifier: MIT
 
 ![PQC-Ready](https://img.shields.io/badge/Security-PQC--Ready-blueviolet?style=flat-square)
 ![REUSE Compliant](https://img.shields.io/badge/REUSE-Compliant-green?style=flat-square)
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/tsukumoakito)
 
 # TSUKUMO Akito (@tsukumoakito)
 
@@ -84,3 +85,9 @@ Hgd+4M6fgRMf1UcqAA==
 | [**dns-stream**](/tsukumoakito/dns-stream) | ![MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square) | ![Build](https://img.shields.io/badge/status-active-success?style=flat-square) |
 | [**zlb**](/tsukumoakito/zlb) | ![MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square) | ![Build](https://img.shields.io/badge/status-benchmarking-orange?style=flat-square) |
 | [**circuit-mesh**](/tsukumoakito/circuit-mesh) | ![AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-red?style=flat-square) | ![Build](https://img.shields.io/badge/status-experimental-orange?style=flat-square) |
+
+## 🤝 Sponsorship & Engineering Inquiries
+
+- **OSS Sponsorship:** Ongoing development of low-overhead Zig/Linux tooling and privacy infrastructure can be supported via **[GitHub Sponsors](https://github.com/sponsors/tsukumoakito)**.
+- **Spot Reviews & Consulting:** Available for short-term, focused technical reviews (Linux server hardening, isolated DFIR triage, CI/CD supply-chain defense, PQC TLS/SSH, and zero-data-retention identity architecture). Contact `tsukumoakito99@duck.com` (PGP encryption supported via the key above).
+- **OSS 開発支援・技術相談:** オープンソース開発への継続支援は **[GitHub Sponsors](https://github.com/sponsors/tsukumoakito)** にて受け付けています。Linux 要塞化・検証環境隔離・DFIR・CI/CD サプライチェーン防衛・ゼロ保持型本人確認等の短期スポット技術診断や設計レビューのご相談は、`tsukumoakito99@duck.com`（上記 PGP 公開鍵による暗号化対応可）までご連絡ください。
